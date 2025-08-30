@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rabbit Gallery</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+    }
+
+    .buttons {
+      position: sticky;
+      top: 0;
+      background: #fff;
+      padding: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .buttons button {
+      margin: 5px;
+      padding: 10px 15px;
+      border: none;
+      background: #f33987;
+      color: white;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .buttons button:hover {
+      background: #a04589;
+    }
+
+    .container img {
+      display: block;
+      width: 100%;
+      height: 900px;       /* adjust height */
+      object-fit: cover;   /* keep proportions nicely */
+      margin: 10px 0;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="buttons">
+    <button onclick="document.getElementById('img1').scrollIntoView({behavior:'smooth'})">
+      Sleepy Rabbit
+    </button>
+    <button onclick="document.getElementById('img2').scrollIntoView({behavior:'smooth'})">
+      Standing Rabbit
+    </button>
+    <button onclick="document.getElementById('img3').scrollIntoView({behavior:'smooth'})">
+      Eating Rabbit
+    </button>
+    <button onclick="document.getElementById('img4').scrollIntoView({behavior:'smooth'})">
+      Walking Rabbit
+    </button>
+  </div>
+
+  <div class="container">
+    <img id="img1" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpIDVxnOvWqoQ6cJyLsVkUl1UMdvtvNy7Iqw&s" alt="Sleepy Rabbit">
+    <img id="img2" src="https://5.imimg.com/data5/SELLER/Default/2023/9/342328255/FJ/KS/IK/107960100/thedecorshed-standing-rabbit-for-garden-decoration-animal-figure-for-garden.jpg" alt="Standing Rabbit">
+    <img id="img3" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHYWL38DXhQ6m6epp_2G4gVYcIl0S_qRKW3w&s" alt="Eating Rabbit">
+    <img id="img4" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLn_tnPuPALiJ12r_rOxgQV7LQ5T3kAdfk9Q&s" alt="Walking Rabbit">
+  </div>
+
+</body>
+</html>
